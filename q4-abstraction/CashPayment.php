@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-final class CardPayment extends PaymentMethod
+final class CashPayment extends PaymentMethod
 {
     public function __construct(
         string $reference, 

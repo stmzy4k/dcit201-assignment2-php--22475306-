@@ -7,7 +7,7 @@
 declare(strict_types=1);
  final class MobileMoneyPayment extends PaymentMethod
  {
-    public functions __construct(
+    public function __construct(
         string $reference,
         private string $phoneNumber,
         private string $network,

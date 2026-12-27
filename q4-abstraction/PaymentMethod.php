@@ -40,7 +40,7 @@ abstract class PaymentMethod implements Payable, Auditable
 
     }
 
-    abstract protected function calculateFee(float $amountGhs): float 
+    abstract protected function calculateFee(float $amountGhs): float; 
     
     public function auditSummary(): string 
     {

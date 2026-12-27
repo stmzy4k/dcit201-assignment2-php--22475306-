@@ -8,7 +8,7 @@ declare(strict_types=1);
 
 interface Payable
 {
-    public function pay(float $amountGhs): string 
+    public function pay(float $amountGhs): string ;
 
     public function getChannelName(): string ;
 }
